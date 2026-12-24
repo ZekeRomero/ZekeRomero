@@ -23,4 +23,4 @@ Every project has tests and CI. Python first; TypeScript and SQL when the job ca
 
 Biked 4,450 miles from Seattle to D.C. with Journey of Hope, helping raise $650,000 for people with disabilities.
 
-[LinkedIn](www.linkedin.com/in/zeke-romero-a9296728b)
+[LinkedIn](https://www.linkedin.com/in/zeke-romero-a9296728b)

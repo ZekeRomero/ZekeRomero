@@ -4,7 +4,7 @@ CS at CU Boulder (May 2027). I build AI agents that do real work for real busine
 
 I run a small software agency, WZR, that ships production apps for paying clients. One dispatch app runs crews across about 700 auto dealerships. Before that I was an AI/ML consulting intern at G2M Insights, building data pipelines and models for client engagements.
 
-**What I'm looking for:** new-grad roles in forward deployed engineering, AI agents, and quant or investment research.
+
 
 #### Featured projects
 
